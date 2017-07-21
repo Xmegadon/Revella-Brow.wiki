@@ -1,0 +1,3 @@
+<a href="http://www.appleofhealth.com/revella-brow/">Revella Brow</a> Applying with your finger or a wipe is the best strategy. Take mind not to evacuate any of the cosmetics while you are doing this. On the off chance that you control the amount you cull you will have a substantially more prominent shot of abstaining from dealing with meager eyebrows. Utilize a pencil to stamp the framework of the temples region that should be culled without going any further. On the off chance that your eyebrows need forming or diminishing, consider an expert wax work. Doing this will keep your eyebrows from being meager. 
+
+http://www.appleofhealth.com/revella-brow/
